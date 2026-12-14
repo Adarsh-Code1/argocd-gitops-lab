@@ -12,7 +12,7 @@ data:
       <title>Argo CD GitOps Lab</title>
     </head>
     <body>
-      <h1>Welcome to Argo CD GitOps Lab!</h1>
+      <h1>GitOps Update: Argo CD Automatically Detects Changes!</h1>
       <p>This application is deployed using Kubernetes and Argo CD.</p>
       <p>Deployment strategy: GitOps</p>
     </body>
